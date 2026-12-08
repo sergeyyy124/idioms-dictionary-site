@@ -1,0 +1,1238 @@
+[
+  {
+    "series": "friends",
+    "season": 1,
+    "episode": 1,
+    "entries": [
+      {
+        "idiom": "all of a sudden",
+        "time_seconds": 105,
+        "meaning": "Происходит неожиданно,без предупреждения",
+        "russian_analogue": "ни с того ни с сего",
+        "usage": "Используется в любых рассказах и историях, когда нужно резко повернуть сюжет и описать неожиданное событие.",
+        "example": "\"We were having a quiet dinner, and all of a sudden the lights went out.\""
+      },
+      {
+        "idiom": "take something well",
+        "time_seconds": 195,
+        "meaning": "Спокойно, достойно или без лишней паники отреагировать на плохие или шокирующие новости.",
+        "russian_analogue": "держаться молодцом",
+        "usage": "Часто используется в связке с отрицанием («didn't take it well»), когда нужно сказать, что человек сильно расстроился или разозлился.",
+        "example": "I had to tell my boss about the mistake, and he didn't take it very well.\""
+      },
+      {
+        "idiom": "grab a spoon",
+        "time_seconds": 465,
+        "meaning": "перестать жалеть себя",
+        "russian_analogue": "взять быка за рога",
+        "usage": "Метафора стала культовой среди фанатов сериала. её используют, чтобы подбодрить друга после расставания или перед новым проектом.",
+        "example": "There are plenty of opportunities out there - stop moping and grab a spoon!\""
+      },
+      {
+        "idiom": "get it together",
+        "time_seconds": 480,
+        "meaning": "успокоиться, начать действовать адекватно",
+        "russian_analogue": "взять себя в руки",
+        "usage": "Можно сказать как самому себе перед сложной задачей, так и другу, который слишком сильно нервничает или ленится.",
+        "example": "You have an exam tomorrow morning, you really need to get it together and start studying.\""
+      },
+      {
+        "idiom": "out of one's mind",
+        "time_seconds": 630,
+        "meaning": "поступать крайне не разумно",
+        "russian_analogue": "не в своём уме",
+        "usage": "Подходит для ситуаций, когда чьё-то решение кажется окружающим абсолютно безумным и нелогичным.",
+        "example": "Are you out of your mind? You can't quit your job without having another one lined up!"
+      },
+      {
+        "idiom": "walk out on somebody",
+        "time_seconds": 975,
+        "meaning": "таймкод: 16 минута 15 секунда внезапно прекратить отношения",
+        "russian_analogue": "уйти в закат",
+        "usage": "Используется с оттенком осуждения или сочувствия, когда речь идёт о предательстве и неожиданном уходе из отношений или проекта",
+        "example": "He just walked out on his family and moved to another city. 3 ДРУЗЬЯ"
+      },
+      {
+        "idiom": "on a roll",
+        "time_seconds": 1095,
+        "meaning": "находиться в полосе успеха",
+        "russian_analogue": "быть в ударе",
+        "usage": "В прямом смысле используют для искренней похвалы за серию побед.",
+        "example": "\"You finished two reports before lunch? Wow, you’re really on a roll today 1"
+      }
+    ]
+  },
+  {
+    "series": "friends",
+    "season": 1,
+    "episode": 2,
+    "entries": [
+      {
+        "idiom": "on the same page",
+        "time_seconds": 45,
+        "meaning": "иметь одинаковое мнение с другим человеком",
+        "russian_analogue": "на одной волне",
+        "usage": "Незаменимая фраза для рабочих созвонов и обсуждения планов с друзьями или партнером, чтобы убедиться, что все всё поняли верно",
+        "example": "Before we start the project, let's make sure we're all on the same page about the deadlines.\" ДРУЗЬЯ"
+      },
+      {
+        "idiom": "the end of the world",
+        "time_seconds": 135,
+        "meaning": "непоправимая катастрофа, трагедия",
+        "russian_analogue": "взять себя в руки",
+        "usage": "Отлично помогает сбить градус драмы, когда друг или коллега переживает из-за пустяка или незначительной ошибки.",
+        "example": "So you missed the train - it's not the end of the world, there's another one in twenty minutes.\""
+      },
+      {
+        "idiom": "off the hook",
+        "time_seconds": 255,
+        "meaning": "освобожденный от ответственности",
+        "russian_analogue": "выйти сухим из воды",
+        "usage": "Уместно, когда кому-то удалось избежать наказания или скучной обязанности (например, отменилась встреча или простили долг).",
+        "example": "meeting got canceled, so you're off the hook for giving that presentation today!"
+      },
+      {
+        "idiom": "out of the blue",
+        "time_seconds": 400,
+        "meaning": "таймкод: 6 минута 40 секунда совершенно неожиданно, внезапно",
+        "russian_analogue": "как гром среди ясного неба",
+        "usage": "Красивый и более выразительный синоним фразы «all of a sudden», который часто используют для описания неожиданных звонков или встреч.",
+        "example": "An old friend from college texted me completely out of the blue yesterday.\""
+      },
+      {
+        "idiom": "make a scene",
+        "time_seconds": 850,
+        "meaning": "устроить бубличный скандал",
+        "russian_analogue": "усторить сцену",
+        "usage": "Чаще всего звучит в просьбах успокоиться в общественных местах -кафе, магазине или на семейном ужине.",
+        "example": "Please lower your voice and don't make a scene in the middle of the restaurant.\""
+      },
+      {
+        "idiom": "call it quits",
+        "time_seconds": 905,
+        "meaning": "по взаимному согласию прекратить что-то",
+        "russian_analogue": "поставить точку",
+        "usage": "можно использовать и при расставании пары, и в конце тяжелого рабочего дня, когда пора идти домой.",
+        "example": "We've been painting this room for six hours let's call it quits for today.\""
+      },
+      {
+        "idiom": "change one's mind",
+        "time_seconds": 1170,
+        "meaning": "таймкод: 19 минута 30 секунда отказаться от прежнего плана",
+        "russian_analogue": "пересмотреть планы",
+        "usage": "Базовое ежедневное выражение для любой ситуации, когда ваши или чужие планы поменялись в последний момент.",
+        "example": "I was going to stay home tonight, but I changed my mind and decided to go to the cinema."
+      }
+    ]
+  },
+  {
+    "series": "friends",
+    "season": 1,
+    "episode": 3,
+    "entries": [
+      {
+        "idiom": "cut somebody slack",
+        "time_seconds": 195,
+        "meaning": "проявить снисхождение",
+        "russian_analogue": "войти в положение",
+        "usage": "Отлично подходит для защиты новичка на работе, уставшего друга или самого себя, когда нужно попросить немного понимания.",
+        "example": "Cut him some slack, it's his first day on the job and he's still learning the ropes"
+      },
+      {
+        "idiom": "on the bright side",
+        "time_seconds": 380,
+        "meaning": "Если взглянуть на неприятную ситуацию с положительной точки зрения и найти в ней хотя бы один плюс.",
+        "russian_analogue": "с другой стороны..",
+        "usage": "Используется как мостик в разговоре, когда нужно подбодрить собеседника после плохой новости и переключить фокус на хорошее.",
+        "example": "We missed our flight, which sucks, but on the bright side, we get an extra day in Rome!"
+      },
+      {
+        "idiom": "cold turkey",
+        "time_seconds": 615,
+        "meaning": "таймкод: 10 минута 15 секунда резко отказаться от вредной привычки",
+        "russian_analogue": "завязать в один день",
+        "usage": "Обычно используется с глаголами «quit» или «stop». Говорить можно не только о сигаретах, но и о кофе, сладком или соцсетях.",
+        "example": "I tried quitting coffee cold turkey last week, and I had a terrible headache for three days. 7 ДРУЗЬЯ"
+      },
+      {
+        "idiom": "win somebody over",
+        "time_seconds": 810,
+        "meaning": "завоевать чью-либо симпатию",
+        "russian_analogue": "очаровать",
+        "usage": "Уместно и в личной жизни (знакомство с родителями партнера), и в бизнесе (удачная презентация, убедившая сложных клиентов).",
+        "example": "At first the clients were skeptical, but her confident presentation won them over.\""
+      },
+      {
+        "idiom": "break somebody's heart",
+        "time_seconds": 1060,
+        "meaning": "причинить кому-то душевную боль, разочаровать или огорчить",
+        "russian_analogue": "разбить сердце",
+        "usage": "Используется как в серьезных драматических разговорах о любви, так и в шутку — например, когда закрывается любимая кофейня.",
+        "example": "It broke my heart to see my old dog looking so sad when I packed my suitcase.\""
+      }
+    ]
+  },
+  {
+    "series": "friends",
+    "season": 1,
+    "episode": 4,
+    "entries": [
+      {
+        "idiom": "bee all ears",
+        "time_seconds": 75,
+        "meaning": "внимательно слушать что-то или кого-то",
+        "russian_analogue": "слушать в оба уха, весь во внимании",
+        "usage": "Идеальная фраза, чтобы показать собеседнику, что вам правда интересно его предложение",
+        "example": "You have an idea how to fix this mess? Go ahead, I'm all ears!"
+      },
+      {
+        "idiom": "down in the dumps",
+        "time_seconds": 225,
+        "meaning": "находиться в подавленном настроении",
+        "russian_analogue": "повесить нос",
+        "usage": "Используется для описания обычной житейской грусти или плохого настроения",
+        "example": "She's been a bit down in the dumps ever since her best friend moved to another city"
+      },
+      {
+        "idiom": "pain in the neck",
+        "time_seconds": 225,
+        "meaning": "крайне раздражающий, назойливый человек",
+        "russian_analogue": "головная боль",
+        "usage": "уместен в офисе.",
+        "example": "Filling out these tax forms every spring is a real pain in the neck. ДРУЗЬЯ"
+      },
+      {
+        "idiom": "out of reach",
+        "time_seconds": 560,
+        "meaning": "1. физически вне зоны доступа 2 недостижимая цель или мечта .",
+        "russian_analogue": "вне зоны досягаемости, не по зубам",
+        "usage": "Универсальная фраза: от предупреждения на лекарствах («Keep out of reach of children») до разговоров о дорогих покупках или целях.",
+        "example": "With the current prices, buying a house in the city center feels completely out of reach"
+      },
+      {
+        "idiom": "call it a night",
+        "time_seconds": 895,
+        "meaning": "принять решение, завершать вечер",
+        "russian_analogue": "закругляться",
+        "usage": "Незаменимое выражение в конце любой вечеринки или рабочей смены",
+        "example": "It's past midnight and I have an early flight - I'm going to call it a night"
+      },
+      {
+        "idiom": "let one's hear down",
+        "time_seconds": 990,
+        "meaning": "расслабиться",
+        "russian_analogue": "сбросить напряжение",
+        "usage": "Отлично подходит для пятничного вечера после тяжелой рабочей недели в кругу близких друзей.",
+        "example": "You've"
+      }
+    ]
+  },
+  {
+    "series": "friends",
+    "season": 1,
+    "episode": 5,
+    "entries": [
+      {
+        "idiom": "a rip-off",
+        "time_seconds": 50,
+        "meaning": "Неоправданно высокая цена, обман покупателя.",
+        "russian_analogue": "грабёж средь бела дня",
+        "usage": "Используется, когда вы купили вещь плохого качества или сходили на мероприятие, которое совсем не стоит потраченных денег.",
+        "example": "Ten dollars for a small bottle of water at the airport is a total rip-off!"
+      },
+      {
+        "idiom": "dump somebody",
+        "time_seconds": 150,
+        "meaning": "Резко прекратить романтические отношения по инициативе одного из партнёров.",
+        "russian_analogue": "дать от ворот поворот; бросить; выставить за дверь",
+        "usage": "Употребляется в неформальном общении с друзьями, когда речь идёт о внезапном или некрасивом расставании пары.",
+        "example": "I can't believe Mark dumped his girlfriend over a text message."
+      },
+      {
+        "idiom": "on purpose",
+        "time_seconds": 280,
+        "meaning": "Совершать действие сознательно, с заранее обдуманным намерением.",
+        "russian_analogue": "нарочно; как назло; с умыслом",
+        "usage": "Применяется, когда нужно подчеркнуть, что человек совершил поступок осознанно, а не случайно.",
+        "example": "I'm really sorry I broke your mug, I didn't do it on purpose. ДРУЗЬЯ 4 5"
+      },
+      {
+        "idiom": "get cold feet",
+        "time_seconds": 435,
+        "meaning": "Испугаться в последний момент и отказаться от решительного шага.",
+        "russian_analogue": "душа в пятки ушла; пойти на попятную; струсить",
+        "usage": "Часто говорят о людях перед свадьбой, переездом, сменой работы или сложным разговором, когда волнение берёт верх.",
+        "example": "Sarah was ready to start her own business, but she got cold feet right before signing the lease."
+      },
+      {
+        "idiom": "break the ice",
+        "time_seconds": 570,
+        "meaning": "Преодолеть первоначальную скованность и неловкость при общении.",
+        "russian_analogue": "растопить лёд; разрядить обстановку",
+        "usage": "Используется при описании знакомства в новой компании, начала деловой встречи или первого свидания.",
+        "example": "Our new teacher told a funny joke on the first day of school to break the ice."
+      },
+      {
+        "idiom": "pull it off",
+        "time_seconds": 730,
+        "meaning": "Успешно справиться с очень трудной или рискованной задачей.",
+        "russian_analogue": "провернуть дело; вытянуть; оказаться на высоте",
+        "usage": "Говорят с восхищением или облегчением, когда кому-то удалось выполнить рискованный план или сдать трудный экзамен.",
+        "example": "We only had two days to prepare the presentation, and I'm amazed we actually pulled it off. ДРУЗЬЯ 7 8"
+      },
+      {
+        "idiom": "stand up for oneself",
+        "time_seconds": 920,
+        "meaning": "Защитить свои права, интересы или достоинство в споре.",
+        "russian_analogue": "постоять за себя; дать отпор; не дать себя в обиду",
+        "usage": "Используется в ситуациях, когда человек сталкивается с несправедливостью на учёбе, работе или в быту и решает дать отпор.",
+        "example": "You shouldn't let your colleagues give you all their work — it's time to stand up for yourself."
+      },
+      {
+        "idiom": "over the moon",
+        "time_seconds": 1065,
+        "meaning": "Испытывать чувство безграничной радости и восторга.",
+        "russian_analogue": "на седьмом небе от счастья; вне себя от радости; земли под собой не чуять",
+        "usage": "Применяется для описания сильной радости от важных жизненных новостей (поступление в вуз, победа в конкурсе).",
+        "example": "Jake was over the moon when he found out he got accepted into his dream university."
+      },
+      {
+        "idiom": "back to square one",
+        "time_seconds": 1215,
+        "meaning": "Вернуться в самое начало после неудачи или срыва планов.",
+        "russian_analogue": "вернуться к разбитому корыту; начать с чистого листа; всё сначала",
+        "usage": "Употребляется, когда долгая работа над проектом, ремонтом или решением проблемы пошла насмарку.",
+        "example": "The client rejected our design completely, so now we are back to square one. ДРУЗЬЯ"
+      }
+    ]
+  },
+  {
+    "series": "friends",
+    "season": 1,
+    "episode": 6,
+    "entries": [
+      {
+        "idiom": "stand out",
+        "time_seconds": 70,
+        "meaning": "Сильно отличаться от окружающих, быть заметным или выдающимся среди других.",
+        "russian_analogue": "выделяться из толпы; бросаться в глаза; быть белой вороной",
+        "usage": "Применяется, когда нужно описать человека с яркой внешностью, необычным талантом или неуместным поведением в компании.",
+        "example": "With her bright red coat, Maria really stood out in the crowd."
+      },
+      {
+        "idiom": "out of one's league",
+        "time_seconds": 220,
+        "meaning": "Недосягаемый по уровню привлекательности, статуса или способностей",
+        "russian_analogue": "не по зубам; птица не твоего полёта; не нашего круга",
+        "usage": "Чаще всего говорят в романтическом контексте, когда кто-то пытается познакомиться с человеком, который кажется слишком красивым или успешным.",
+        "example": "He is a famous actor, so I feel like he is completely out of my league."
+      },
+      {
+        "idiom": "big break",
+        "time_seconds": 315,
+        "meaning": "Удачный шанс, счастливый случай.",
+        "russian_analogue": "звёздный час; счастливый билет; большой прорыв",
+        "usage": "Используется в рассказах о работе, творчестве или спорте, когда человек долго ждёт возможности проявить себя и получает её.",
+        "example": "Landing the lead role in that movie was the young actress's big break. ДРУЗЬЯ 4 5"
+      },
+      {
+        "idiom": "drive somebody crazy",
+        "time_seconds": 500,
+        "meaning": "Сильно раздражать, выводить из себя или, наоборот, вызывать сильное увлечение.",
+        "russian_analogue": "сводить с ума; действовать на нервы; доводить до белого каления",
+        "usage": "Употребляется в быту, когда чья-то навязчивая привычка, шум или странное поведение вызывают сильное раздражение.",
+        "example": "Please stop tapping your pen on the desk — it's driving me crazy!"
+      },
+      {
+        "idiom": "be on board",
+        "time_seconds": 645,
+        "meaning": "Полностью поддерживать идею, соглашаться участвовать в общем деле или плане.",
+        "russian_analogue": "быть в деле; быть заодно; поддерживать обеими руками",
+        "usage": "Используется на работе, в учёбе или при планировании поездки с друзьями, когда все участники подтверждают своё согласие.",
+        "example": "Everyone on the team is on board with the new project schedule."
+      },
+      {
+        "idiom": "behind somebody's back",
+        "time_seconds": 795,
+        "meaning": "Тайком от кого-либо, без ведома человека (обычно о чём-то нечестном или неприятном).",
+        "russian_analogue": "за спиной; втихомолку; за глаза",
+        "usage": "Применяется, когда речь идёт о сплетнях, тайных сделках или поступках, которые скрывают от друга или коллеги.",
+        "example": "It hurts to find out that your close friends were gossiping behind your back. ДРУЗЬЯ 7"
+      },
+      {
+        "idiom": "blow one's chance",
+        "time_seconds": 950,
+        "meaning": "Упустить прекрасную возможность из-за собственной глупости, ошибки или небрежности.",
+        "russian_analogue": "упустить свой шанс; проворонить удачу; всё испортить",
+        "usage": "Говорят с сожалением после неудачного собеседования, проваленного экзамена или неловкого поступка на свидании.",
+        "example": "I was late for the interview and completely blew my chance of getting the job."
+      },
+      {
+        "idiom": "at the end of the day",
+        "time_seconds": 1090,
+        "meaning": "В конечном счёте, в итоге, если отбросить всё лишнее и посмотреть на суть.",
+        "russian_analogue": "в конце концов; в сухом остатке; в конечном итоге",
+        "usage": "Используется в конце спора или длинного обсуждения, чтобы подвести главный итог и выделить самое важное.",
+        "example": "We can argue about the details, but at the end of the day, safety comes first. ДРУЗЬЯ"
+      }
+    ]
+  },
+  {
+    "series": "friends",
+    "season": 1,
+    "episode": 7,
+    "entries": [
+      {
+        "idiom": "on the spot",
+        "time_seconds": 90,
+        "meaning": "Сразу же, немедленно, на месте (или в неловком положении, когда нужно дать быстрый ответ).",
+        "russian_analogue": "на месте; без промедления; врасплох",
+        "usage": "Применяется, когда решение принимается мгновенно или когда человеку задают неожиданный вопрос, на который нужно сразу ответить.",
+        "example": "The manager liked my portfolio so much that he hired me on the spot."
+      },
+      {
+        "idiom": "lose one's nerve",
+        "time_seconds": 375,
+        "meaning": "Потерять самообладание, испугаться и отказаться от задуманного в самый ответственный момент.",
+        "russian_analogue": "струсить; потерять присутствие духа; спасовать",
+        "usage": "Говорят перед публичным выступлением, прыжком с парашютом или важным признанием, когда страх мешает сделать шаг.",
+        "example": "I was going to sing at the school concert, but I lost my nerve right before going on stage."
+      },
+      {
+        "idiom": "out of nowhere",
+        "time_seconds": 520,
+        "meaning": "Совершенно внезапно, неизвестно откуда, без каких-либо предупреждений.",
+        "russian_analogue": "как из-под земли; ниоткуда; как снег на голову",
+        "usage": "Употребляется при описании неожиданных встреч, резких перемен погоды или внезапного появления проблем.",
+        "example": "We were walking down an empty street when a stray cat appeared out of nowhere. ДРУЗЬЯ 4 5"
+      },
+      {
+        "idiom": "trapped in a corner",
+        "time_seconds": 805,
+        "meaning": "Оказаться в безвыходном положении, когда нет возможности избежать неприятного разговора или решения.",
+        "russian_analogue": "загнанный в угол; припёртый к стенке",
+        "usage": "Применяется, когда собеседник задаёт неудобные вопросы или обстоятельства вынуждают действовать против своей воли.",
+        "example": "With three deadlines on the same day, I felt completely trapped in a corner."
+      },
+      {
+        "idiom": "break the silence",
+        "time_seconds": 940,
+        "meaning": "Прервать затянувшееся молчание, заговорить первым в тишине.",
+        "russian_analogue": "нарушить тишину; прервать молчание",
+        "usage": "Употребляется в описании неловких пауз в разговоре, тишины в классе или во время отключения электричества.",
+        "example": "Nobody knew what to say after the bad news, until Anna finally broke the silence."
+      },
+      {
+        "idiom": "make a move",
+        "time_seconds": 1075,
+        "meaning": "Предпринять решительное действие, сделать первый шаг.",
+        "russian_analogue": "сделать первый шаг; начать действовать",
+        "usage": "Часто звучит в советах друзей, когда кто-то стесняется познакомиться с человеком.",
+        "example": "If you really like him, stop waiting and make a move before someone else does. ДРУЗЬЯ"
+      }
+    ]
+  },
+  {
+    "series": "friends",
+    "season": 1,
+    "episode": 8,
+    "entries": [
+      {
+        "idiom": "read between the lines",
+        "time_seconds": 345,
+        "meaning": "Понимать скрытый смысл сказанного или написанного, догадываться о том, о чём умалчивают напрямую.",
+        "russian_analogue": "читать между строк; понимать с полуслова",
+        "usage": "Используется, когда собеседник говорит намёками, а вы безошибочно угадываете его настоящие чувства или мотивы.",
+        "example": "She said she was fine, but if you read between the lines, you could tell she was deeply hurt."
+      },
+      {
+        "idiom": "pull someone's leg",
+        "time_seconds": 490,
+        "meaning": "Разыгрывать кого-либо, подшучивать, говорить неправду ради смеха.",
+        "russian_analogue": "морочить голову; вешать лапшу на уши; разыгрывать; подкалывать",
+        "usage": "Звучит в дружеских беседах, когда кто-то рассказывает нелепую или невероятную историю, а слушатель сомневается в её правдивости.",
+        "example": "You didn't really win the lottery, did you? Stop pulling my leg!"
+      },
+      {
+        "idiom": "give someone the creeps",
+        "time_seconds": 635,
+        "meaning": "Вызывать чувство страха, отвращения или сильного дискомфорта; пугать своим видом или поведением.",
+        "russian_analogue": "бросать в дрожь; вызывать мурашки; пугать до чёртиков",
+        "usage": "Употребляется при описании мрачных мест (например, заброшенных домов или кладбищ) или странных, навязчивых людей.",
+        "example": "That old abandoned house at the end of the street always gives me the creeps. ДРУЗЬЯ 4 5"
+      },
+      {
+        "idiom": "hold one's tongue",
+        "time_seconds": 785,
+        "meaning": "Промолчать, сдержаться и не высказать всё, что думаешь, чтобы избежать ссоры или обиды.",
+        "russian_analogue": "прикусить язык; держать язык за зубами; сдержать себя",
+        "usage": "Применяется в семейных спорах или на работе, когда очень хочется раскритиковать кого-то, но вежливость или обстоятельства требуют тишины.",
+        "example": "I really wanted to tell him he was wrong, but I held my tongue to keep the peace."
+      },
+      {
+        "idiom": "let it go",
+        "time_seconds": 920,
+        "meaning": "Отпустить ситуацию, перестать зацикливаться на старых обидах, тревогах или прошлых ошибках.",
+        "russian_analogue": "выбросить из головы; забыть и простить; отпустить ситуацию",
+        "usage": "Используется в дружеских советах, когда человек слишком долго переживает из-за мелочи или события, которое уже нельзя изменить.",
+        "example": "The argument happened two weeks ago — it's time to forgive him and just let it go."
+      },
+      {
+        "idiom": "take a trip down memory lane",
+        "time_seconds": 1195,
+        "meaning": "Предаться приятным воспоминаниям о прошлом, разглядывая старые фотографии или вещи.",
+        "russian_analogue": "окунуться в воспоминания; совершить путешествие в прошлое; поностальгировать",
+        "usage": "Говорят на встречах одноклассников, семейных ужинах или при разборе старых альбомов, когда все вспоминают забавные случаи из детства.",
+        "example": "Looking through our old high school yearbooks was a wonderful trip down memory lane. ДРУЗЬЯ"
+      }
+    ]
+  },
+  {
+    "series": "friends",
+    "season": 1,
+    "episode": 9,
+    "entries": [
+      {
+        "idiom": "count someone in",
+        "time_seconds": 80,
+        "meaning": "Включить кого-либо в список участников, принять в компанию для общего дела или праздника.",
+        "russian_analogue": "я в деле; рассчитывайте на меня; я с вами",
+        "usage": "Звучит при организации вечеринки, поездки с друзьями или совместного проекта, когда человек с радостью соглашается поучаствовать.",
+        "example": "If you guys are ordering pizza for movie night, definitely count me in!"
+      },
+      {
+        "idiom": "make ends meet",
+        "time_seconds": 370,
+        "meaning": "Едва справляться с финансовыми расходами, жить от зарплаты до зарплаты без возможности откладывать деньги.",
+        "russian_analogue": "сводить концы с концами; еле-еле перебиваться",
+        "usage": "Применяется в разговорах о деньгах, высокой стоимости жизни, студенческом бюджете или первой низкооплачиваемой работе.",
+        "example": "After moving to a big city, it was really hard for her to make ends meet on a waitress's salary."
+      },
+      {
+        "idiom": "under pressure",
+        "time_seconds": 510,
+        "meaning": "В состоянии сильного стресса, спешки или психологического давления из-за ответственности.",
+        "russian_analogue": "под давлением; в напряжённой обстановке; как на иголках",
+        "usage": "Употребляется во время экзаменов, дедлайнов, сложных переговоров или подготовки к важному празднику, когда всё нужно успеть вовремя.",
+        "example": "Some people panic before exams, while others actually work better under pressure. ДРУЗЬЯ 4 5"
+      },
+      {
+        "idiom": "spill the beans",
+        "time_seconds": 675,
+        "meaning": "Случайно или намеренно проболтаться, раскрыть секрет или испортить сюрприз.",
+        "russian_analogue": "выложить всё как на духу; проболтаться; раскрыть карты",
+        "usage": "Говорят в компании друзей, когда кто-то не выдерживает и рассказывает тайну о вечеринке-сюрпризе или чьём-то секрете.",
+        "example": "We were planning a surprise birthday party for Kate, until Tom accidentally spilled the beans."
+      },
+      {
+        "idiom": "ruin the mood",
+        "time_seconds": 1050,
+        "meaning": "Испортить праздничную, романтическую или весёлую атмосферу неуместными словами или поступком.",
+        "russian_analogue": "испортить всю малину; отравить настроение; сбить настрой",
+        "usage": "Применяется, когда во время душевного разговора, праздника или свидания кто-то начинает жаловаться или поднимает неприятную тему.",
+        "example": "Everything was going great at the dinner party until someone brought up politics and ruined the mood."
+      },
+      {
+        "idiom": "bless someone's heart",
+        "time_seconds": 1185,
+        "meaning": "Выражение искренней благодарности, умиления или доброжелательного сочувствия в адрес человека.",
+        "russian_analogue": "золотой человек",
+        "usage": "Звучит, когда кто-то проявляет неожиданную заботу, помогает в трудную минуту или делает милый, трогательный жест.",
+        "example": "My neighbor brought me hot chicken soup when I had the flu, bless her heart. ДРУЗЬЯ"
+      }
+    ]
+  },
+  {
+    "series": "friends",
+    "season": 1,
+    "episode": 10,
+    "entries": [
+      {
+        "idiom": "make a pact",
+        "time_seconds": 200,
+        "meaning": "Заключить дружеский уговор, дать взаимное обещание строго придерживаться определённого правила.",
+        "russian_analogue": "заключить пакт; ударить по рукам; дать слово друг другу",
+        "usage": "Применяется, когда друзья договариваются вместе худеть, не пользоваться телефонами на встрече или прийти на вечеринку без пары.",
+        "example": "We made a pact not to look at our phones during dinner so we could actually talk."
+      },
+      {
+        "idiom": "bring someone down",
+        "time_seconds": 345,
+        "meaning": "Портить настроение, вгонять в тоску",
+        "russian_analogue": "нагонять тоску; портить весь настрой; выбивать из колеи",
+        "usage": "Используется, когда в весёлой компании кто-то начинает рассказывать грустные истории или критиковать чужие идеи.",
+        "example": "Don't listen to his pessimistic comments — he's just trying to bring you down"
+      },
+      {
+        "idiom": "keep someone company",
+        "time_seconds": 495,
+        "meaning": "Составить кому-либо компанию, побыть рядом, чтобы человеку не было скучно или одиноко.",
+        "russian_analogue": "составить компанию; скрасить одиночество; побыть за компанию",
+        "usage": "Употребляется в повседневном общении, когда кто-то предлагает пойти вместе в магазин, посидеть в кафе или подождать кого-то.",
+        "example": "I have to wait an hour for my train — would you mind staying to keep me company? ДРУЗЬЯ 4 5"
+      },
+      {
+        "idiom": "be attached at the hip",
+        "time_seconds": 640,
+        "meaning": "Быть неразлучными, проводить абсолютно всё время вместе и никуда не ходить друг без друга.",
+        "russian_analogue": "не разлей вода; ходить хвостиком; быть неразлучными",
+        "usage": "Так с улыбкой говорят о лучших друзьях или влюблённых парах, которые повсюду появляются только вдвоём.",
+        "example": "Ever since they started college together, those two have been attached at the hip."
+      },
+      {
+        "idiom": "go too far",
+        "time_seconds": 790,
+        "meaning": "Перейти границы разумного или допустимого, зайти слишком далеко в шутке, споре или поступке.",
+        "russian_analogue": "перегнуть палку; перейти все границы; хватить через край",
+        "usage": "Применяется, когда чья-то шутка становится обидной или поступок выходит за рамки приличий.",
+        "example": "I know you were only joking, but calling him a failure in front of everyone was going too far."
+      },
+      {
+        "idiom": "turn the tables",
+        "time_seconds": 1075,
+        "meaning": "Резко изменить ситуацию в свою пользу, поменять роли так, что проигрывающий становится победителем.",
+        "russian_analogue": "перевернуть игру; поменять правила игры; взять реванш",
+        "usage": "Используется в рассказах о спорах, соревнованиях или хитрых планах, когда человек неожиданно перехватывает инициативу.",
+        "example": "The rival team was winning in the first half, but we managed to turn the tables after the break."
+      }
+    ]
+  },
+  {
+    "series": "sheldon",
+    "season": 1,
+    "episode": 1,
+    "entries": [
+      {
+        "idiom": "fit in",
+        "time_seconds": 290,
+        "meaning": "Вписаться в коллектив, стать «своим» в новой группе людей, соответствовать принятым правилам.",
+        "russian_analogue": "вписаться в компанию; стать своим",
+        "usage": "Широко используется при обсуждении перехода в новую школу, смены работы или переезда, когда человеку нужно адаптироваться среди незнакомцев.",
+        "example": "Moving to a new high school is tough because every teenager just wants to fit in."
+      },
+      {
+        "idiom": "keep one's head down",
+        "time_seconds": 430,
+        "meaning": "Не высовываться, вести себя тихо и незаметно, чтобы избежать лишнего внимания и неприятностей.",
+        "russian_analogue": "не высовываться; сидеть тише воды, ниже травы; не привлекать к себе внимания",
+        "usage": "Употребляется как дружеский или родительский совет в сложной обстановке (например, в первый день в строгой школе или при смене начальства).",
+        "example": "On your first day at the new school, just keep your head down and don't argue with the teachers."
+      },
+      {
+        "idiom": "be on one's own",
+        "time_seconds": 570,
+        "meaning": "Действовать самостоятельно, без чьей-либо помощи, поддержки или присмотра.",
+        "russian_analogue": "быть предоставленным самому себе; действовать в одиночку; рассчитывать только на себя",
+        "usage": "Применяется, когда человек остаётся один решать сложную задачу или впервые сталкивается с ситуацией, где родители и друзья не могут помочь.",
+        "example": "Once you enter the exam room, you are completely on your own. ДЕТСТВО ШЕЛДОНА 4 5"
+      },
+      {
+        "idiom": "tell on someone",
+        "time_seconds": 705,
+        "meaning": "Пожаловаться на кого-либо старшим, выдать чужой проступок.",
+        "russian_analogue": "наябедничать; донести; заложить",
+        "usage": "Постоянно звучит в общении между братьями, сёстрами и одноклассниками, когда кто-то нарушает правила, а другой грозится рассказать об этом взрослым.",
+        "example": "If you take my bicycle without asking again, I'm going to tell on you to Mom!"
+      },
+      {
+        "idiom": "break the rules",
+        "time_seconds": 850,
+        "meaning": "Нарушить установленные правила, пойти против принятого порядка или инструкций.",
+        "russian_analogue": "нарушить правила; пойти против системы; перейти границы дозволенного",
+        "usage": "Используется в школе, спорте или повседневной жизни, когда кто-то сознательно игнорирует дресс-код, расписание или общие договорённости.",
+        "example": "Sheldon hates it when his classmates break the school dress code rules."
+      },
+      {
+        "idiom": "have a hard time",
+        "time_seconds": 985,
+        "meaning": "Сталкиваться с трудностями, испытывать сложности или переживать непростой период.",
+        "russian_analogue": "приходиться несладко; испытывать трудности; с трудом справляться",
+        "usage": "Звучит, когда мы сочувствуем человеку, которому тяжело даётся новый предмет, адаптация в коллективе или важный выбор.",
+        "example": "Even though he is a genius, Sheldon has a hard time understanding people's emotions. ДЕТСТВО ШЕЛДОНА 7"
+      },
+      {
+        "idiom": "take someone's hand",
+        "time_seconds": 1120,
+        "meaning": "Взять за руку (в переносном смысле — оказать моральную поддержку, проявить теплоту и участие в трудную минуту).",
+        "russian_analogue": "протянуть руку помощи; поддержать в трудную минуту; подставить плечо",
+        "usage": "Употребляется в семейных и дружеских отношениях, когда близкий человек молчаливым жестом или поступком помогает справиться со страхом и тревогой.",
+        "example": "Before the big family prayer, his father quietly took his hand to show his support."
+      },
+      {
+        "idiom": "have one's nose in a book",
+        "time_seconds": 75,
+        "meaning": "Постоянно читать, быть полностью поглощённым чтением книг и не замечать ничего вокруг.",
+        "russian_analogue": "уткнуться носом в книгу; проглатывать книги одну за другой; не отрываться от чтения",
+        "usage": "Применяется, когда говорят о заядлых книголюбах или школьниках, которые проводят всё свободное время за чтением вместо прогулок.",
+        "example": "Whenever you visit Sheldon, he always has his nose in a book about physics or astronomy."
+      }
+    ]
+  },
+  {
+    "series": "sheldon",
+    "season": 1,
+    "episode": 2,
+    "entries": [
+      {
+        "idiom": "step out of one's comfort zone",
+        "time_seconds": 190,
+        "meaning": "Сделать что-то непривычное или пугающее, отказаться от привычного образа действий ради развития.",
+        "russian_analogue": "выйти из зоны комфорта; переступить через себя; рискнуть попробовать новое",
+        "usage": "Широко используется в советах по личностному росту, учёбе и общению, когда человеку нужно преодолеть застенчивость и заговорить с незнакомцами.",
+        "example": "Joining the school debate club forced me to step out of my comfort zone and speak in public."
+      },
+      {
+        "idiom": "read the room",
+        "time_seconds": 405,
+        "meaning": "Улавливать общее настроение и эмоции окружающих людей, понимать, что уместно сказать или сделать в данный момент.",
+        "russian_analogue": "чувствовать обстановку; улавливать настроение публики; понимать намёки",
+        "usage": "Употребляется в ситуациях, когда кто-то не замечает неловкой тишины или раздражения собеседников и продолжает говорить неуместные вещи.",
+        "example": "He kept telling jokes during the serious meeting because he completely failed to read the room."
+      },
+      {
+        "idiom": "give something a try",
+        "time_seconds": 520,
+        "meaning": "Попробовать что-то сделать, рискнуть и проверить, получится ли задуманное на практике.",
+        "russian_analogue": "рискнуть попробовать; попытать счастья; дать шанс",
+        "usage": "Звучит как дружеский совет или подбадривание, когда человек сомневается, стоит ли браться за новое хобби, блюдо или сложную задачу.",
+        "example": "I've never played chess before, but I'm willing to give it a try if you teach me the rules. ДЕТСТВО ШЕЛДОНА 4 5"
+      },
+      {
+        "idiom": "put oneself out there",
+        "time_seconds": 655,
+        "meaning": "Преодолеть стеснение, проявить инициативу и открыться новым знакомствам или возможностям, несмотря на страх отказа.",
+        "russian_analogue": "сделать шаг навстречу; проявить инициативу; заявить о себе",
+        "usage": "Часто используется в советах по поиску друзей, работы или отношений, когда человеку нужно перестать сидеть в стороне и начать общаться.",
+        "example": "You won't meet anyone new if you stay home all weekend — you have to put yourthree. ut there."
+      },
+      {
+        "idiom": "strike up a conversation",
+        "time_seconds": 890,
+        "meaning": "Завязать непринуждённый разговор с незнакомым или малознакомым человеком.",
+        "russian_analogue": "завести беседу; разговориться; зацепиться языками",
+        "usage": "Применяется при описании случайных знакомств в очереди, транспорте, библиотеке или на вечеринке.",
+        "example": "While waiting for the bus, he struck up a conversation with a stranger who was reading his favorite book."
+      },
+      {
+        "idiom": "hit it off",
+        "time_seconds": 980,
+        "meaning": "Сразу поладить, быстро найти общий язык и почувствовать взаимную симпатию с первой встречи.",
+        "russian_analogue": "сразу спеться; сойтись характерами; с первого слова найти общий язык",
+        "usage": "Говорят о новых знакомых, коллегах или соседях по комнате, которые с первых минут общения начинают понимать друг друга с полуслова.",
+        "example": "Sheldon and Tam met in the school library and immediately hit it off because of their shared interest in rockets. ДЕТСТВО ШЕЛДОНА 7"
+      },
+      {
+        "idiom": "take someone under one's wing",
+        "time_seconds": 1115,
+        "meaning": "Взять кого-либо под свою опеку, помогать, обучать и защищать более младшего или неопытного человека.",
+        "russian_analogue": "взять под крыло; взять шефство; опекать",
+        "usage": "Употребляется в школе, университете или на новой работе, когда старший товарищ или наставник помогает новичку освоиться.",
+        "example": "As an older student, Tam took Sheldon under his wing and showed him how things work at high school."
+      },
+      {
+        "idiom": "birds of a feather",
+        "time_seconds": 1160,
+        "meaning": "Люди со схожими интересами, характером и взглядами, которые естественным образом тянутся друг к другу.",
+        "russian_analogue": "одного поля ягоды; рыбак рыбака видит издалека; два сапога пара",
+        "usage": "Говорят с улыбкой о друзьях или единомышленниках, которые быстро находят общий язык из-за похожих увлечений или странностей.",
+        "example": "Both of them love building model rockets and reading sci-fi, so they are truly birds of a feather. ДЕТСТВО ШЕЛДОНА"
+      }
+    ]
+  },
+  {
+    "series": "sheldon",
+    "season": 1,
+    "episode": 3,
+    "entries": [
+      {
+        "idiom": "have nothing to lose",
+        "time_seconds": 225,
+        "meaning": "Находиться в положении, когда человек ничем не рискует и в случае неудачи ничего не потеряет.",
+        "russian_analogue": "терять нечего; хуже уже не будет; ничем не рисковать",
+        "usage": "Звучит как аргумент или подбадривание перед сложным разговором, участием в конкурсе или важной просьбой, когда попытка не принесёт вреда.",
+        "example": "You should definitely apply for that scholarship — even if you don't get it, you have nothing to lose."
+      },
+      {
+        "idiom": "play with fire",
+        "time_seconds": 320,
+        "meaning": "Совершать опасные, рискованные поступки, которые легко могут привести к серьёзным неприятностям.",
+        "russian_analogue": "играть с огнём; ходить по краю; испытывать судьбу",
+        "usage": "Применяется, когда кто-то нарушает строгие запреты, обманывает близких или связывается с ненадёжными людьми.",
+        "example": "Skipping classes right before the final exams is really playing with fire."
+      },
+      {
+        "idiom": "take a leap of faith",
+        "time_seconds": 430,
+        "meaning": "Решиться на важный шаг или поверить во что-то без стопроцентных гарантий и доказательств успеха.",
+        "russian_analogue": "прыжок веры; рискнуть и довериться; шагнуть в неизвестность",
+        "usage": "Используется в разговорах о переезде в другой город, смене профессии или доверии человеку, когда логика сомневается, но интуиция подсказывает действовать.",
+        "example": "Moving abroad without knowing anyone was scary, so I just had to take a leap of faith. ДЕТСТВО ШЕЛДОНА 4 5"
+      },
+      {
+        "idiom": "keep one's fingers crossed",
+        "time_seconds": 570,
+        "meaning": "Сильно надеяться на удачу и благоприятный исход дела, желать успеха себе или другому.",
+        "russian_analogue": "держать кулачки; скрестить пальцы на удачу; надеяться на лучшее",
+        "usage": "Постоянно звучит перед экзаменами, собеседованиями, медицинскими обследованиями или оглашением результатов конкурса.",
+        "example": "My driving test is tomorrow morning, so please keep your fingers crossed for me!"
+      },
+      {
+        "idiom": "be on edge",
+        "time_seconds": 675,
+        "meaning": "Находиться в состоянии сильного нервного напряжения, тревоги, беспокойства или раздражительности.",
+        "russian_analogue": "быть как на иголках; сидеть как на пороховой бочке; быть на взводе",
+        "usage": "Употребляется в стрессовых ситуациях — например, в зале ожидания больницы, перед важным выступлением или в ожидании плохих новостей.",
+        "example": "The whole family was on edge while waiting for the doctor to come out of the operating room."
+      },
+      {
+        "idiom": "put one's cards on the table",
+        "time_seconds": 820,
+        "meaning": "Честно и открыто высказать свои истинные намерения, чувства или условия без недомолвок.",
+        "russian_analogue": "раскрыть карты; выложить всё начистоту; говорить без обиняков",
+        "usage": "Применяется во время серьёзных семейных разговоров, деловых переговоров или выяснения отношений, когда пора прекратить скрывать правду.",
+        "example": "Let's put all our cards on the table and discuss what we really want from this partnership. ДЕТСТВО ШЕЛДОНА 7 8"
+      },
+      {
+        "idiom": "a blessing in disguise",
+        "time_seconds": 950,
+        "meaning": "Неприятность или проблема, которая на первый взгляд кажется неудачей, но в итоге оборачивается большой удачей или пользой.",
+        "russian_analogue": "не было бы счастья, да несчастье помогло; всё к лучшему",
+        "usage": "Говорят с облегчением спустя время после опоздания на рейс, отмены планов или отказа в работе, когда выясняется, что это уберегло от беды.",
+        "example": "Missing that flight turned out to be a blessing in disguise because I met my future business partner at the airport."
+      },
+      {
+        "idiom": "heart in one's throat",
+        "time_seconds": 1045,
+        "meaning": "Испытывать сильный испуг, волнение или тревогу, от которых перехватывает дыхание и колотится сердце.",
+        "russian_analogue": "сердце в пятки ушло; душа замерла; сердце колотится в горле",
+        "usage": "Используется при описании моментов резкого страха или сильного волнения — например, во время опасной поездки, прыжка с высоты или ожидания диагноза.",
+        "example": "When the car suddenly skidded on the icy road, my heart was in my throat."
+      },
+      {
+        "idiom": "count one's blessings",
+        "time_seconds": 1150,
+        "meaning": "Ценить то хорошее, что уже есть в жизни, и быть благодарным судьбе и близким, несмотря на трудности.",
+        "russian_analogue": "благодарить судьбу; ценить то, что имеешь; радоваться каждому дню",
+        "usage": "Звучит в тёплых семейных беседах после пережитого кризиса или болезни, когда люди осознают, как важно здоровье и поддержка родных.",
+        "example": "After everyone recovered from the illness, we realized how important it is to count our blessings every day. ДЕТСТВО ШЕЛДОНА"
+      }
+    ]
+  },
+  {
+    "series": "sheldon",
+    "season": 1,
+    "episode": 4,
+    "entries": [
+      {
+        "idiom": "hard to swallow",
+        "time_seconds": 95,
+        "meaning": "Трудно поверить, тяжело принять или смириться с неприятной правдой.",
+        "russian_analogue": "трудно проглотить; не укладывается в голове",
+        "usage": "Применяется, когда человеку сообщают неожиданную, обидную или пугающую новость, с которой тяжело согласиться сразу.",
+        "example": "Losing the championship in the final seconds was a bitter pill to swallow for the whole team"
+      },
+      {
+        "idiom": "all in one's head",
+        "time_seconds": 230,
+        "meaning": "Существующий только в воображении, надуманный, не имеющий реальных физических причин.",
+        "russian_analogue": "только у тебя в голове; накручивать себя; плод воображения",
+        "usage": "Звучит, когда кто-то сильно тревожится из-за вымышленной угрозы или страха, а близкие или врач пытаются его успокоить.",
+        "example": "The doctor ran all the tests and assured me that my fear of choking was all in my head."
+      },
+      {
+        "idiom": "face one's fears",
+        "time_seconds": 375,
+        "meaning": "Перестать убегать от того, что пугает, смело столкнуться со своим страхом и преодолеть его.",
+        "russian_analogue": "взглянуть страху в глаза; перебороть себя; пойти навстречу страху",
+        "usage": "Используется при обсуждении фобий, публичных выступлений или сложных жизненных испытаний, когда нужно проявить смелость.",
+        "example": "If you want to get over your fear of flying, you eventually have to face your fears and board a plane. ДЕТСТВО ШЕЛДОНА 4 5"
+      },
+      {
+        "idiom": "be hooked on something",
+        "time_seconds": 670,
+        "meaning": "Сильно увлечься чем-либо, «подсесть» на интересное занятие, книгу, сериал или игру.",
+        "russian_analogue": "подсесть на что-либо; загореться; уйти с головой",
+        "usage": "Постоянно звучит в разговорах о хобби, видеоиграх, комиксах или сериалах, от которых невозможно оторваться.",
+        "example": "After reading just one issue of the comic book, Sheldon was completely hooked on the story."
+      },
+      {
+        "idiom": "get carried away",
+        "time_seconds": 810,
+        "meaning": "Чрезмерно увлечься чем-либо, потерять чувство меры и забыть о времени или первоначальных планах.",
+        "russian_analogue": "увлечься не на шутку; потерять голову; разойтись не на шутку",
+        "usage": "Применяется, когда человек настолько погружается в интересную книгу, покупки или спор, что забывает обо всём вокруг.",
+        "example": "I only meant to read for ten minutes before bed, but I got carried away and finished the whole book."
+      },
+      {
+        "idiom": "lose track of time",
+        "time_seconds": 915,
+        "meaning": "Перестать следить за временем, не заметить, как быстро пролетели часы за интересным занятием.",
+        "russian_analogue": "потерять счёт времени; не заметить, как время пролетело; засидеться",
+        "usage": "Знакомая всем ситуация, когда за увлекательной беседой, игрой или чтением наступает поздний вечер, а кажется, что прошло пять минут.",
+        "example": "When you are having a great conversation with an old friend, it's easy to lose track of time. ДЕТСТВО ШЕЛДОНА 7"
+      },
+      {
+        "idiom": "piece of cake",
+        "time_seconds": 1145,
+        "meaning": "Очень лёгкое дело, задача, которая не требует никаких усилий.",
+        "russian_analogue": "проще пареной репы; пара пустяков; раз плюнуть",
+        "usage": "Говорят с облегчением или гордостью, когда сложная на первый взгляд задача оказывается совсем простой на практике.",
+        "example": "Once Sheldon stopped overthinking, eating solid food again was a piece of cake."
+      },
+      {
+        "idiom": "crunch the numbers",
+        "time_seconds": 220,
+        "meaning": "Производить сложные математические расчёты, анализировать статистику и цифры для принятия решения.",
+        "russian_analogue": "просчитать всё до копейки; провести расчёты; поработать с цифрами",
+        "usage": "Применяется в учёбе, бизнесе или при планировании бюджета, когда нужно внимательно посчитать расходы, шансы или результаты.",
+        "example": "Sheldon grabbed his calculator and started crunching the numbers to help the football coach improve the team's strategy."
+      }
+    ]
+  },
+  {
+    "series": "sheldon",
+    "season": 1,
+    "episode": 5,
+    "entries": [
+      {
+        "idiom": "in the spotlight",
+        "time_seconds": 530,
+        "meaning": "Находиться в центре всеобщего внимания, получать много похвалы или пристального интереса от окружающих.",
+        "russian_analogue": "в центре внимания; в лучах славы; под прицелом взглядов",
+        "usage": "Используется в рассказах о внезапной популярности, победе в конкурсе или публичном выступлении, когда все смотрят только на одного человека.",
+        "example": "Being the smartest kid in school usually kept him quiet, so he felt uncomfortable being suddenly in the spotlight."
+      },
+      {
+        "idiom": "behind the scenes",
+        "time_seconds": 800,
+        "meaning": "За кулисами, тайно, без огласки для широкой публики (о скрытой подготовке или настоящих причинах событий).",
+        "russian_analogue": "за кулисами; за кадром; скрыто от посторонних глаз",
+        "usage": "Употребляется, когда речь идёт о невидимой работе организаторов праздника, тайных договорённостях или скрытой помощи.",
+        "example": "Everyone cheered for the football team, not knowing that Sheldon was calculating all the plays behind the scenes."
+      },
+      {
+        "idiom": "let someone down",
+        "time_seconds": 935,
+        "meaning": "Подвести кого-либо, не оправдать ожиданий и разочаровать близкого человека или команду.",
+        "russian_analogue": "подвести; разочаровать; не оправдать доверия",
+        "usage": "Звучит при извинениях или обсуждении поступков, когда человек не выполнил обещание или не помог в важный момент.",
+        "example": "He promised his mom he would get an A on the test, and he felt terrible when he let her down. ДЕТСТВО ШЕЛДОНА 5"
+      },
+      {
+        "idiom": "back on track",
+        "time_seconds": 1155,
+        "meaning": "Вернуться в привычную колею, восстановить нормальный ход дел или исправить ситуацию после сбоя.",
+        "russian_analogue": "вернуться в колею; встать на рельсы; наладить дела",
+        "usage": "Используется после болезни, отпуска или временных неудач в учёбе, когда человек снова начинает продуктивно работать.",
+        "example": "After getting a tutor for physics, he finally got his grades back on track."
+      },
+      {
+        "idiom": "prove someone wrong",
+        "time_seconds": 100,
+        "meaning": "Доказать чью-либо неправоту на деле, опровергнуть чужой скептицизм реальным результатом.",
+        "russian_analogue": "утереть нос; доказать обратное; посрамить скептиков",
+        "usage": "Звучит, когда в человека не верят, сомневаются в его способностях, а он решает во что бы то ни стало добиться успеха и показать свою правоту.",
+        "example": "When the NASA representative dismissed his calculations, Sheldon became determined to prove him wrong."
+      }
+    ]
+  },
+  {
+    "series": "sheldon",
+    "season": 1,
+    "episode": 6,
+    "entries": [
+      {
+        "idiom": "hold a grudge",
+        "time_seconds": 235,
+        "meaning": "Долго помнить обиду, таить злобу на человека за старый проступок и не желать его прощать.",
+        "russian_analogue": "затаить обиду; держать камень за пазухой; быть злопамятным",
+        "usage": "Применяется при обсуждении конфликтов между друзьями или родственниками, когда один из участников годами не может забыть прошлую ссору.",
+        "example": "Sheldon is the kind of person who can hold a grudge for years if someone insults his intelligence."
+      },
+      {
+        "idiom": "cost an arm and a leg",
+        "time_seconds": 525,
+        "meaning": "Стоить баснословных денег, быть непомерно дорогим для семейного бюджета.",
+        "russian_analogue": "стоить целое состояние; влететь в копеечку; драть три шкуры",
+        "usage": "Постоянно звучит при обсуждении крупных покупок, техники, ремонта или учёбы, когда цена кажется заоблачной.",
+        "example": "Buying a personal computer and a modem in the"
+      },
+      {
+        "idiom": "eat one's words",
+        "time_seconds": 945,
+        "meaning": "Быть вынужденным признать свою неправоту и взять свои слова обратно после того, как произошло то, во что человек не верил.",
+        "russian_analogue": "взять свои слова обратно; прикусить язык; признать поражение",
+        "usage": "Применяется в спорах, когда один человек скептически отзывается о чужой идее, а в итоге всё срабатывает именно так, как предсказывал оппонент.",
+        "example": "He laughed at my idea at first, but I'm going to make him eat his words when it succeeds. ДЕТСТВО ШЕЛДОНА 5"
+      },
+      {
+        "idiom": "burn the midnight oil",
+        "time_seconds": 1040,
+        "meaning": "Работать, учиться или заниматься проектом допоздна, засиживаться за делами глубокой ночью.",
+        "russian_analogue": "засиживаться допоздна; жечь полуночное масло; грызть гранит науки по ночам",
+        "usage": "Используется школьниками, студентами и специалистами в период сессии, дедлайнов или увлечённой работы над сложной задачей.",
+        "example": "Sheldon spent the whole week burning the midnight oil to finish his mathematical proof."
+      },
+      {
+        "idiom": "sweet victory",
+        "time_seconds": 1155,
+        "meaning": "Долгожданная, заслуженная победа, которая приносит особое удовольствие после трудной борьбы или недоверия окружающих.",
+        "russian_analogue": "сладкий вкус победы; заслуженный триумф; полная победа",
+        "usage": "Употребляется в момент триумфа после сложного соревнования, спора или долгого труда, когда справедливость наконец восторжествовала.",
+        "example": "Watching the rocket land safely on television was a moment of sweet victory for him. ДЕТСТВО ШЕЛДОНА"
+      }
+    ]
+  },
+  {
+    "series": "sheldon",
+    "season": 1,
+    "episode": 7,
+    "entries": [
+      {
+        "idiom": "secret weapon",
+        "time_seconds": 90,
+        "meaning": "Секретное оружие (в переносном смысле — скрытый козырь, тайный рецепт или особое преимущество, обеспечивающее победу).",
+        "russian_analogue": "секретное оружие; тайный козырь; козырь в рукаве",
+        "usage": "Применяется в кулинарии, спорте или соревнованиях, когда у кого-то есть уникальный ингредиент, приём или навык, который приносит успех.",
+        "example": "Meemaw's secret brisket recipe was her secret weapon at every family barbecue."
+      },
+      {
+        "idiom": "beg for something",
+        "time_seconds": 225,
+        "meaning": "Умолять о чём-либо, настойчиво упрашивать, выпрашивать уступку или милость.",
+        "russian_analogue": "вымаливать; упрашивать на коленях; клянчить",
+        "usage": "Звучит в семейных и дружеских спорах, когда один человек пытается добиться прощения, рецепта или разрешения на что-либо.",
+        "example": "George tried everything to get the recipe, short of getting on his knees and begging for it."
+      },
+      {
+        "idiom": "take sides",
+        "time_seconds": 510,
+        "meaning": "Принимать чью-либо сторону в споре или конфликте, открыто поддерживать одного из оппонентов.",
+        "russian_analogue": "встать на чью-либо сторону; принять сторону; занять позицию",
+        "usage": "Используется во время семейных ссор или споров между друзьями, когда третьему человеку приходится выбирать, кого поддержать.",
+        "example": "When her husband and her mother started arguing over the brisket, Mary refused to take sides. ДЕТСТВО ШЕЛДОНА 4 5"
+      },
+      {
+        "idiom": "be in agony",
+        "time_seconds": 920,
+        "meaning": "Испытывать сильнейшую физическую боль или душевные муки.",
+        "russian_analogue": "корчиться от боли; мучиться; лезть на стену от боли",
+        "usage": "Употребляется при описании сильной зубной боли, травмы спины или тяжёлого недомогания.",
+        "example": "George was lying on the couch in agony because he couldn't move his back."
+      },
+      {
+        "idiom": "call a truce",
+        "time_seconds": 1065,
+        "meaning": "Заключить перемирие, договориться о временном или полном прекращении ссоры и вражды.",
+        "russian_analogue": "объявить перемирие; закопать топор войны; пойти на мировую",
+        "usage": "Звучит в конце затянувшегося спора между членами семьи, соседями или коллегами, когда обе стороны устали ругаться.",
+        "example": "Tired of fighting over the recipe, George and Meemaw finally decided to call a truce."
+      },
+      {
+        "idiom": "take to the grave",
+        "time_seconds": 1165,
+        "meaning": "Унести тайну в могилу — хранить секрет до конца жизни и никому его не раскрывать.",
+        "russian_analogue": "унести в могилу; хранить как зеницу ока; никому не проболтаться до конца дней",
+        "usage": "Говорят с улыбкой или абсолютной серьёзностью о семейных тайнах, рецептах или личных секретах, которые никогда не будут разглашены.",
+        "example": "She swore she would take her secret brisket recipe to the grave rather than give it away. ДЕТСТВО ШЕЛДОНА"
+      }
+    ]
+  },
+  {
+    "series": "sheldon",
+    "season": 1,
+    "episode": 8,
+    "entries": [
+      {
+        "idiom": "on the same wavelength",
+        "time_seconds": 90,
+        "meaning": "Быть на одной волне — мыслить одинаково, легко понимать друг друга без лишних слов и разделять общие интересы.",
+        "russian_analogue": "на одной волне; понимать с полуслова; родственные души",
+        "usage": "Применяется, когда два человека (например, отец и сын или близкие друзья) быстро находят общий язык благодаря похожему складу ума.",
+        "example": "When talking about physics and space launches, George and Sheldon were finally on the same wavelength."
+      },
+      {
+        "idiom": "bonding time",
+        "time_seconds": 225,
+        "meaning": "Время, проведённое вместе для сближения и укрепления эмоциональной связи между родными или друзьями.",
+        "russian_analogue": "время по душам; семейное сближение; время для двоих",
+        "usage": "Звучит в семейных беседах, когда родители и дети отправляются в совместную поездку или на прогулку, чтобы пообщаться без суеты.",
+        "example": "Driving all the way to Florida together was great bonding time for Sheldon and his father"
+      },
+      {
+        "idiom": "pour down",
+        "time_seconds": 375,
+        "meaning": "Лить как из ведра (о сильном проливном дожде, который внезапно портит планы на прогулку или поездку).",
+        "russian_analogue": "лить как из ведра; хлынуть стеной; разверзлись хляби небесные",
+        "usage": "Постоянно употребляется в быту при обсуждении плохой погоды, когда ливень застаёт врасплох в дороге или на отдыхе.",
+        "example": "Just as they arrived at the space center, it started to pour down and ruined the launch. ДЕТСТВО ШЕЛДОНА 4 5"
+      },
+      {
+        "idiom": "be in a rut",
+        "time_seconds": 665,
+        "meaning": "Погрязнуть в рутине, застрять в однообразном и скучном образе жизни без радости и перемен.",
+        "russian_analogue": "застрять в колее; погрязнуть в рутине; день сурка",
+        "usage": "Используется, когда человек жалуется на скучную повседневность (дом — работа — дом) и решает спонтанно сменить обстановку или имидж.",
+        "example": "Mary felt like she was stuck in a rut doing housework every day, so she decided to have a fun girls' weekend."
+      },
+      {
+        "idiom": "turn heads",
+        "time_seconds": 935,
+        "meaning": "Привлекать всеобщее внимание, вызывать восхищение или удивление своим необычным и ярким внешним видом.",
+        "russian_analogue": "приковывать взгляды; производить фурор; заставлять оборачиваться вслед",
+        "usage": "Употребляется при описании новой яркой причёски, модного наряда или необычного образа, который никого не оставляет равнодушным.",
+        "example": "With her bold new hairstyle inspired by Cyndi Lauper, she definitely turned heads at the salon."
+      },
+      {
+        "idiom": "make the best of something",
+        "time_seconds": 1065,
+        "meaning": "Извлечь максимум пользы и удовольствия из неудачной ситуации, не унывать, когда планы рушатся.",
+        "russian_analogue": "не унывать и брать от жизни лучшее; выжать максимум из ситуации; найти плюс в неудаче",
+        "usage": "Говорят с уважением о людях, которые, столкнувшись с плохой погодой в отпуске или отменой мероприятия, всё равно находят способ отлично провести время.",
+        "example": "Even though the rocket launch was canceled, George and Sheldon made the best of their trip by spending time together. ДЕТСТВО ШЕЛДОНА"
+      },
+      {
+        "idiom": "dead end",
+        "time_seconds": 1160,
+        "meaning": "Тупик (в переносном смысле — безвыходное положение или направление в науке и работе, которое никуда не ведёт).",
+        "russian_analogue": "зайти в тупик; безвыходное положение; тупиковая ветвь",
+        "usage": "Применяется в учёбе, исследованиях или спорах, когда становится ясно, что выбранный путь решения проблемы не даёт результата.",
+        "example": "Scientists thought the experiment had reached a dead end until a new theory explained the strange results."
+      }
+    ]
+  },
+  {
+    "series": "sheldon",
+    "season": 1,
+    "episode": 9,
+    "entries": [
+      {
+        "idiom": "cut corners",
+        "time_seconds": 85,
+        "meaning": "Срезать углы (в переносном смысле — делать работу небрежно, халтурить, обходить правила ради экономии времени или сил).",
+        "russian_analogue": "халтурить; идти по пути наименьшего сопротивления; делать спустя рукава",
+        "usage": "Применяется при обсуждении учёбы, ремонта или работы, когда кто-то пытается сдать проект быстрее, пропуская важные этапы.",
+        "example": "Georgie always tries to cut corners on his homework instead of actually studying the material. 1 ДЕТСТВО ШЕЛДОНА 2 3"
+      },
+      {
+        "idiom": "white lie",
+        "time_seconds": 230,
+        "meaning": "Ложь во спасение — безобидный, мелкий обман, который используют из вежливости, чтобы никого не обидеть или избежать пустяковых проблем.",
+        "russian_analogue": "ложь во спасение; безобидная выдумка; невинная ложь",
+        "usage": "Звучит в этических спорах и быту, когда мы говорим, что подарок понравился, или придумываем благовидный предлог, чтобы не расстраивать близкого человека.",
+        "example": "Sometimes people tell a small white lie just to avoid hurting a friend's feelings."
+      },
+      {
+        "idiom": "get away with something",
+        "time_seconds": 375,
+        "meaning": "Остаться безнаказанным, избежать заслуженного наказания или критики за проступок.",
+        "russian_analogue": "выйти сухим из воды; сойти с рук",
+        "usage": "Постоянно употребляется в школе и семье, когда один ребёнок нарушает правила, а другой возмущается, что ему это сходит с рук.",
+        "example": "Sheldon couldn't stand watching his brother cheat on a test and get away with it."
+      },
+      {
+        "idiom": "beat the system",
+        "time_seconds": 665,
+        "meaning": "Обойти систему — найти хитрую лазейку в правилах или законах и использовать её в свою пользу.",
+        "russian_analogue": "обвести вокруг пальца; найти лазейку; перехитрить систему",
+        "usage": "Говорят с улыбкой или упрёком, когда человек придумывает нестандартный способ избежать скучных обязанностей или сдать экзамен.",
+        "example": "Instead of doing the extra work, he spent hours trying to figure out how to beat the system. ДЕТСТВО ШЕЛДОНА 5 6"
+      },
+      {
+        "idiom": "bend the rules",
+        "time_seconds": 800,
+        "meaning": "Слегка нарушить или подстроить правила под себя в качестве исключения, не разрушая их полностью.",
+        "russian_analogue": "закрыть глаза на правила; сделать исключение; обойти формальности",
+        "usage": "Применяется, когда учитель, родитель или начальник делает небольшую поблажку ради хорошего дела или в особой ситуации.",
+        "example": "Even the strictest teachers sometimes bend the rules when a student has a good excuse."
+      },
+      {
+        "idiom": "guilty conscience",
+        "time_seconds": 930,
+        "meaning": "Нечистая совесть — мучительное чувство вины и тревоги после совершённого обмана или нечестного поступка.",
+        "russian_analogue": "нечистая совесть; угрызения совести; кошки на душе скребут",
+        "usage": "Употребляется, когда человек не может спокойно спать или общаться с близкими, потому что скрывает свой проступок.",
+        "example": "Sheldon's guilty conscience kept him awake all night after he forged his mother's signature."
+      },
+      {
+        "idiom": "learn one's lesson",
+        "time_seconds": 1155,
+        "meaning": "сделать правильный вывод из собственной ошибки или неудачи, чтобы больше её не повторять.",
+        "russian_analogue": "усвоить урок; обжечься и поумнеть; намотать на ус",
+        "usage": "Звучит в конце поучительной истории, когда человек столкнулся с последствиями своей хитрости или беспечности и исправился.",
+        "example": "After getting caught with the fake doctor's note, Sheldon definitely learned his lesson about lying. ДЕТСТВО ШЕЛДОНА"
+      }
+    ]
+  },
+  {
+    "series": "sheldon",
+    "season": 1,
+    "episode": 10,
+    "entries": [
+      {
+        "idiom": "big fish in a small pond",
+        "time_seconds": 90,
+        "meaning": "Важная персона в ограниченном кругу — человек, который кажется выдающимся только на фоне более слабых или неопытных окружающих.",
+        "russian_analogue": "первый парень на деревне; большая рыба в маленьком пруду; местная знаменитость",
+        "usage": "Применяется, когда лучший ученик маленькой школы или провинциального городка сталкивается с по-настоящему сильными конкурентами в большом центре.",
+        "example": "In his hometown school, Sheldon was a big fish in a small pond, but the academy for gifted kids was full of geniuses."
+      },
+      {
+        "idiom": "once-in-a-lifetime opportunity",
+        "time_seconds": 225,
+        "meaning": "Уникальный шанс, который выпадает человеку только один раз в жизни и который ни в коем случае нельзя упускать.",
+        "russian_analogue": "шанс всей жизни; уникальный случай; раз в жизни бывает",
+        "usage": "Звучит при обсуждении редкой стажировки, приглашения в престижную школу, гранта или необычного путешествия.",
+        "example": "Getting invited to study at a prestigious boarding school in Dallas was a once-in-a-lifetime opportunity for him."
+      },
+      {
+        "idiom": "leave the nest",
+        "time_seconds": 370,
+        "meaning": "Покинуть родительское гнездо — уехать из родного дома, чтобы начать самостоятельную взрослую жизнь или учёбу.",
+        "russian_analogue": "вылететь из гнезда; оторваться от родительского крыла; уйти в самостоятельное плавание",
+        "usage": "Постоянно используется родителями и родственниками, когда дети поступают в университет в другом городе или съезжают в свою квартиру.",
+        "example": "Mary wasn't emotionally ready for her nine-year-old son to leave the nest so soon. ДЕТСТВО ШЕЛДОНА 4 5"
+      },
+      {
+        "idiom": "empty nest",
+        "time_seconds": 660,
+        "meaning": "чувство грусти, одиночества и тоски, которое испытывают родители после отъезда детей из дома.",
+        "russian_analogue": "синдром пустого гнезда; опустевший дом; тишина в доме",
+        "usage": "Применяется в разговорах о семейной психологии, когда без привычной суеты и голоса ребёнка дом кажется слишком тихим и пустым.",
+        "example": "Even though the twins were still at home, the house felt like an empty nest without Sheldon's constant questions."
+      },
+      {
+        "idiom": "put on a brave face",
+        "time_seconds": 805,
+        "meaning": "Делать вид, что всё в порядке, скрывать свою грусть, страх или разочарование, чтобы не расстраивать окружающих.",
+        "russian_analogue": "держаться молодцом; не подавать виду; сохранять бодрый вид",
+        "usage": "Звучит при проводах близких или в трудный момент, когда человек старается улыбаться и не плакать на людях.",
+        "example": "Mary tried to put on a brave face at the bus station, even though she wanted to cry."
+      },
+      {
+        "idiom": "miss someone terribly",
+        "time_seconds": 940,
+        "meaning": "Очень сильно скучать по кому-либо, остро ощущать нехватку близкого человека рядом.",
+        "russian_analogue": "безумно скучать; места себе не находить без кого-либо; тосковать всей душой",
+        "usage": "Используется в письмах, звонках и разговорах о разлуке с семьёй или друзьями.",
+        "example": "Even Georgie admitted that the house was too quiet and they all missed Sheldon terribly ДЕТСТВО ШЕЛДОНА 7"
+      },
+      {
+        "idiom": "follow one's heart",
+        "time_seconds": 1050,
+        "meaning": "Поступать так, как подсказывают чувства и интуиция, а не только холодный расчёт или чужие советы.",
+        "russian_analogue": "слушать зов сердца; поступать по велению души; доверять своим чувствам",
+        "usage": "Звучит при принятии важных жизненных решений — о возвращении домой, выборе профессии или смене места учёбы.",
+        "example": "For once in his life, Sheldon decided to follow his heart instead of pure logic and returned home."
+      },
+      {
+        "idiom": "home sweet home",
+        "time_seconds": 1155,
+        "meaning": "Дом, милый дом — радостное и тёплое чувство уюта, безопасности и счастья при возвращении в родные стены.",
+        "russian_analogue": "дом, милый дом; в гостях хорошо, а дома лучше; родные пенаты",
+        "usage": "Классическая фраза, которую произносят с облегчением, переступая порог своей квартиры после долгой поездки или отъезда.",
+        "example": "After spending several days away in Dallas, stepping back into his own bedroom felt like home sweet home. Харитонова София словарь идиом из сериалов \"Друзья\" и \"Детство Шелдона\" 1-10 серии проектная работа 2026 год"
+      }
+    ]
+  }
+]
